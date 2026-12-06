@@ -73,10 +73,12 @@
 			\draw[previousWork] (0,0) circle (1ex);
 			\fill[previousWork] (0,0) -- (90:1ex) arc (90:\endangle:1ex) -- cycle;
 		\else
-			\path (0,0) circle (1ex);
+			\ifnum#1=0
+				\path (0,0) circle (1ex);
+			\else
+				\fill[previousWork] (0,0) circle (0.38ex);
+			\fi
 		\fi
-%		\draw[previousWork] (0,0) circle (1ex);
-%		\fill[previousWork] (0,0) -- (90:1ex) arc (90:\endangle:1ex) -- cycle;
 	\end{tikzpicture}%
 	\hspace{1em}%
 }
@@ -129,7 +131,7 @@ comments
 %Section: Title--------------------------------------
 \centering
 \href{https://sap586.github.io/Resume/}{$ \Uparrow$}{Sagar Panchal}	\\
-\small \href{mailto:sap586@nyu.edu}{sap586@nyu.edu}		\textbullet{+1 (607) 314-0114}		\textbullet {Broome, NY - 13901}	\\
+\small \href{mailto:sap586@nyu.edu}{sap586@nyu.edu}		\textbullet{+1 (607) 314-0114}		\textbullet {Binghamton, NY - 13901}	\\
 
 \vspace{-0.8em}
 
@@ -181,38 +183,14 @@ Software Engineer with hands-on machine operation experience, my career has span
 
 \hfill\begin{tabular}{p{0.38\textwidth}p{0.50\textwidth}}
 {	\partcircfill{0}	 				}	& {		}\\
-{	Software:							}	& {		}\\
-{ 	\textbullet	\rlap{	C, C++, C\#, \underline{Java}								}	}	& { \partcircfill{0}	Automation:											}\\
-{ 	\textbullet	\rlap{	Git (SourceTree, bash)										}	} 	& { \partcircfill{82}	Distributed control systems (PC + RTOS(VxWorks))	}\\
-{ 	\textbullet	\rlap{	Python (AI-driven)											}	}	& { \partcircfill{75} 	PC-based machine control systems					}\\
-{	\textbullet	\rlap{	Web \& db applications										}	}	& {	\partcircfill{65} 	Embedded control systems 							}\\
-{	\textbullet	\rlap{	Upgrading large-scale \& legacy codebases						}	}	& {	\partcircfill{50} 	PLC/SCADA based automation systems (Ladder. FBD)	}\\
-{	\textbullet	\rlap{	Vision, sensing \& motion control : optical and non-optical sensors, process-level motion sequencing		}	}	& {		}\\
-
+{ 	\partcircfill{0}	Software														}	& { \partcircfill{0}	Automation											}\\
+{ 	\partcircfill{-1}	C, C++, C\#														} 	& { \partcircfill{82}	Distributed control systems (PC + RTOS(VxWorks))	}\\
+{ 	\partcircfill{-1}	\underline{Java}												}	& { \partcircfill{75} 	PC-based machine control systems					}\\
+{ 	\partcircfill{-1}	Git (terminal, SourceTree, VS Code)								}	& {	\partcircfill{65} 	Embedded control systems 							}\\
+{ 	\partcircfill{-1}	large-scale \& legacy codebases									}	& {	\partcircfill{50} 	PLC/SCADA based automation systems (Ladder. FBD)	}\\
+{ 	\partcircfill{-1}	\rlap{Computer Vision : Keyence, Cognex and previously OpenCV}	}	& {		}\\
+{	\partcircfill{-1}	\rlap{Misc: Python | Machine/process simulation (three.js) | web (html, css, js) | db (mdb, sql) | GitHub Actions (AI-driven)			}	}	& {		}\\
 \end{tabular}
-
-%\hfill\begin{tabular}{p{0.50\textwidth}p{0.38\textwidth}}
-%{	\partcircfill{0}	 																				}	& {		}\\
-%{	\partcircfill{0}	Automation:																		}	& {		}\\
-%{ 	\partcircfill{85} 	PC based machine automation systems (C,C++,C\#,Java)							}	& { \partcircfill{0}	Software Development:										}\\
-%{ 	\partcircfill{75} 	Real-time operating system (VxWorks)											} 	& { \partcircfill{82}	\rlap{Desktop - \underline{Java}, C\#, Python (AI-driven)	}	}\\
-%{ 	\partcircfill{65} 	Computer Vision (Keyence, Cognex \& previously OpenCV)							}	& { \partcircfill{70} 	Web - HTML, CSS, JS, DB - MDB, SQL							}\\
-%{	\partcircfill{80}	Control logic implementation, execution \& testing								}	& {	\partcircfill{80} 	Git(SourceTree, Bash), Jira, Bitbucket 						}\\
-%{	\partcircfill{72}	System troubleshooting \& root cause analysis								}	& {	\partcircfill{82} 	Maintaining large-scale \& legacy codebases					}\\
-%{	\partcircfill{50}	\rlap{PLC based industrial automation systems (Ladder, FBD), HMI, SCADA		}	}	& {		}\\
-%\end{tabular}
-
-%\hspace{6em}\begin{tabular}{rl}	\small{}
-%\small{}	   {		Process Control :		}	&	{	\partcircfill{82}	Control logic implementation, execution and testing									}		\\
-%\small{}	   {								}	&	{	\partcircfill{78}	Process improvement and enhancement													}		\\
-%\small{} 	   {		Software :				}	& 	{ 	\partcircfill{70} 	Desktop - Java (Primary), C\#, Python (AI-driven workflows), Web - HTML, CSS, JS	} 		\\
-%\small{} 											& 	{ 	\partcircfill{80} 	Maintain large-scale \& legacy software systems 									} 		\\
-%\small{} 											& 	{ 	\partcircfill{85} 	Git(SourceTree, Bash) 																} 		\\
-%\small{}	   {		Automation :			}	&	{	\partcircfill{80}	PC based Machine Automation systems (C,C++,C\#,Java)								}		\\
-%\small{}	   {								}	&	{	\partcircfill{78}	Real Time \& Distributed Systems (VxWorks)											}		\\
-%\small{}	   {								}	&	{	\partcircfill{72}	Vision Systems (Keyence, Cognex, OpenCV)											}		\\
-%\small{}	   										&	{	\partcircfill{50}	PLC Based Industrial Automation systems (Ladder, FBD), HMI, SCADA					}		\\
-%\end{tabular}
 
 %Section: Professional Experience--------------------------------------
 \vspace{0em}
@@ -235,7 +213,7 @@ Software Engineer with hands-on machine operation experience, my career has span
 \textbullet	&		{\fontspec{Inter}	Enable field and application engineers to successfully deploy and validate applications by providing technical guidance, interpreting machine data, and supplying required configurations or software updates.	}	\\
 \textbullet	&		{\fontspec{Inter}	Replicate site issues and lead diagnosis to reach the root cause of problems.	}	\\
 \multicolumn{2}{l}{\fontspec{Inter}Key contributions:} \\
-\textbullet	&		{\fontspec{Inter}	Designed, developed, and delivered \underline{Selective Placement}, Fuzion’s first smart pick/buffer/place workflow using customer provided categories and avoiding-priorities, improving product quality and placement intelligence.	}	\\
+\textbullet	&		{\fontspec{Inter}	Designed, developed, and delivered \underline{Selective Placement}, Fuzion’s first smart pick/buffer/place workflow using customer provided categories and avoiding-priorities, improving product quality and placement intelligence. \href{https://sap586.github.io/GPP/GPP.html?SP_demo_40}{[View Demo]}	}	\\
 \textbullet	&		{\fontspec{Inter}	Engineered SBS using Keyence SR-X300, delivering Fuzion’s first side-barcode scanning capability, making fuzion scan barcode in all the three X, Y and Z axes, with live-view, traceability, and full error-recovery retuning support.}	\\
 \textbullet	&		{\fontspec{Inter}	Upgraded the AMS workflow from a single point to 13 wafer-level locations, improving calibration robustness and hence maintaining placement accuracy.}	\\
 \textbullet	&		{\fontspec{Inter}	Increased platform intelligence by enabling Fuzion to make its own decision to bypass configurable number of pockets for DTF fed matrix trays instead of waiting for operator input on every barcode failures.}	\\

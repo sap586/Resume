@@ -22,6 +22,8 @@
 \usepackage{fontawesome5}
 \usepackage{pgffor} % Standard package for looping
 \usepackage{tabularx}
+\usepackage{xcolor} % Required to change text and icon colors
+\usepackage{tikz}
 
 \hypersetup{colorlinks,breaklinks,urlcolor=linkcolour, linkcolor=linkcolour}
 \defaultfontfeatures{Mapping=tex-text}
@@ -52,9 +54,6 @@
 \newcommand{\PreviousWorkBullet}[1]{
   \noindent\hspace*{2.0em}$\circ$ & {\fontspec{Inter} #1} \\
 }
-\usepackage{xcolor} % Required to change text and icon colors
-
-\usepackage{tikz}
 
 \newcommand*{\partcirc}[2]{%
 	\hspace{-1em}%
@@ -65,22 +64,65 @@
 	\hspace{1em}%
 }
 
+
+%
+% partcircfill : 
+% Pie chart creator
+% number of arguments : 1
+% provide % of expertise if you want to show expertise in the document.
+% +ve : will generate pie chart of provided value
+%  0  : will generate pie chart of white color, just filling the space
+% -ve : will generate bullet of size 0.3ex, aligned to the pie charts.
+%
+% what is ex ?
+% ex is the height of the lowercase letter "x" in the current font.
+%
 \newcommand*{\partcircfill}[1]{%
 	\hspace{0em}%
+	% calculate end-engle based on the value frovided in the argument. [0-100] -> [0-360]
 	\pgfmathsetmacro{\endangle}{90 - 3.6*#1}
 	\begin{tikzpicture}[baseline=-0.6ex]
 		\ifnum#1>0
+			% +ve number is provided, draw a circle and fill from top, going right (or clockwise) until calculated end-angle
 			\draw[previousWork] (0,0) circle (1ex);
 			\fill[previousWork] (0,0) -- (90:1ex) arc (90:\endangle:1ex) -- cycle;
 		\else
-			\ifnum#1=0
-				\path (0,0) circle (1ex);
-			\else
-				\fill[previousWork] (0,0) circle (0.38ex);
+			% 0 was provided. draw a circle at coordinate 0,0, do not fill.
+			\path (0,0) circle (1ex);
+			\ifnum#1<0
+				% -ve number was provided : draw bullet of size 0.3ex
+				\fill[previousWork] (0,0) circle (0.3ex);
 			\fi
 		\fi
 	\end{tikzpicture}%
 	\hspace{1em}%
+}
+
+\newcommand*{\skillbar}[1]{%
+    \hspace{0em}%
+    \begin{tikzpicture}[baseline=-0.25ex]
+
+        % Overall bar size
+        \pgfmathsetmacro{\barlen}{2.0}      % cm
+        \pgfmathsetmacro{\filllen}{\barlen*#1/100}
+
+        % Outline
+        \draw[previousWork] (0,0) rectangle (\barlen cm,0.5ex);
+
+        % Fill
+        \fill[previousWork]
+            (0,0)
+            rectangle
+            (\filllen cm,0.5ex);
+
+        % Position marker
+        \fill[previousWork]
+            (\filllen cm-0.06cm,-0.20ex)
+            rectangle
+            (\filllen cm+0.06cm,0.7ex);
+
+    \end{tikzpicture}%
+    \hspace{1em}%
 }
 
 \newcommand*{\pacman}[1]{%
@@ -172,15 +214,15 @@ Software Engineer with hands-on machine operation experience, my career has span
 \section{\SectionSize{\textbf{Skills:}}}
 \vspace{-3em}
 
-\hfill\begin{tabular}{p{0.38\textwidth}p{0.50\textwidth}}
-{	\partcircfill{0}	 				}	& {		}\\
-{ 	\partcircfill{0}	Software														}	& { \partcircfill{0}	Automation											}\\
-{ 	\partcircfill{-1}	C, C++, C\#, \underline{Java}, Python							} 	& { \partcircfill{82}	Distributed control systems (PC + RTOS(VxWorks))	}\\
-{ 	\partcircfill{-1}	Git (terminal, SourceTree, VS Code)								}	& { \partcircfill{75} 	PC-based machine control systems					}\\
-{ 	\partcircfill{-1}	web (html, css, js) | db (mdb, sql)								}	& {	\partcircfill{65} 	Embedded control systems 							}\\
-{ 	\partcircfill{-1}	large-scale \& legacy codebases									}	& {	\partcircfill{50} 	PLC/SCADA based automation systems (Ladder. FBD)	}\\
-{ 	\partcircfill{-1}	\rlap{Computer Vision : Keyence, Cognex and previously OpenCV		}	}	& {		}\\
-{	\partcircfill{-1}	\rlap{AI-driven: Machine/process simulation (three.js) | GitHub Actions 	}	}	& {		}\\
+\begin{tabular}{p{0.25\textwidth}p{0.45\textwidth}p{0.10\textwidth}}
+{	\partcircfill{0}	 										}	& {																					}	&	{	}\\
+{ 	\partcircfill{0}	Software								}	& { \partcircfill{0}	Automation													}	&	{	}\\
+{ 	\partcircfill{-1}	C \hfill \skillbar{75}					} 	& { \partcircfill{82}	Distributed control systems (PC + RTOS(VxWorks))			}	&	{	}\\
+{ 	\partcircfill{-1}	C++ \hfill \skillbar{68}				}	& { \partcircfill{75} 	PC-based machine control systems							}	&	{	}\\
+{ 	\partcircfill{-1}	C\# \hfill \skillbar{74}				}	& {	\partcircfill{65} 	Embedded control systems 									}	&	{	}\\
+{ 	\partcircfill{-1}	\underline{Java} \hfill \skillbar{85}	}	& {	\partcircfill{55} 	\rlap{PLC/SCADA based automation systems (Ladder. FBD)	}	}	&	{	}\\
+{ 	\partcircfill{-1}	Python \hfill\skillbar{80}				}	& {	\partcircfill{65} 	Computer Vision												}	&	{	}\\
+{	\partcircfill{-1}	Git		 								}	& {																					}	&	{	}\\
 \end{tabular}
 
 %Section: Professional Experience--------------------------------------

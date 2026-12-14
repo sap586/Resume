@@ -1,5 +1,21 @@
 \documentclass[a4paper]{article}
 
+% 
+% Thanks for visiting !
+% 
+
+% 
+% How I got into Latex ?
+%
+% My first resume was on Sharelatex
+% They provided the initial resume samples, code, and code editor - compiled into pdf online.
+% Luckily I took the backup of my code for study, before Sharelatex changed to OverLeaf and became a paid service.
+% I still had the code, so that motivated me to build up my own local system for my own resume management.
+% Today, I have ability to compile  my own resume or create any any pdf files based on requirements, in both MAC and WINDOWS environment.
+% I have also recently discovered a way to compile and create pdf files on GITHUB ENVIRONMENT using  Github-Actions technology.
+% If you are interested, feel free to ask me about RESUME-LAB(https://sap586.github.io/resume-lab/) at sap586@nyu.edu.
+% 
+
 \usepackage[
     a4paper,
     left=0.4in,
@@ -55,6 +71,10 @@
   \noindent\hspace*{2.0em}$\circ$ & {\fontspec{Inter} #1} \\
 }
 
+%
+% partcirc : 
+% \partcircfill{start_angle}{end_angle}
+%
 \newcommand*{\partcirc}[2]{%
 	\hspace{-1em}%
 	\begin{tikzpicture}[baseline=-0.6ex]
@@ -66,10 +86,9 @@
 
 
 %
-% partcircfill : 
-% Pie chart creator
-% number of arguments : 1
-% provide % of expertise if you want to show expertise in the document.
+% partcircfill : Pie Chart creator
+% \partcircfill{expertise_percentage}
+% provide value of expertise out of 100 if you want to show expertise in the document.
 % +ve : will generate pie chart of provided value
 %  0  : will generate pie chart of white color, just filling the space
 % -ve : will generate bullet of size 0.3ex, aligned to the pie charts.
@@ -98,6 +117,11 @@
 	\hspace{1em}%
 }
 
+%
+% skillbar : Skill bar creator
+% \skillbar{expertise_percentage}
+% provide value of expertise out of 100 if you want to show expertise in the document.
+%
 \newcommand*{\skillbar}[1]{%
     \hspace{0em}%
     \begin{tikzpicture}[baseline=-0.25ex]
@@ -125,6 +149,11 @@
     \hspace{1em}%
 }
 
+%
+% pacman : creates pacman symbol
+% \pacman{wide_mouth_open}
+% provide value of wide_mouth_open out of 100 (try values between 60 and 90)
+%
 \newcommand*{\pacman}[1]{%
 	\hspace{-1em}%
 	\pgfmathsetmacro{\mouth}{(100-#1)*1.8}
@@ -136,7 +165,11 @@
 	\hspace{1em}%
 }
 
-
+%
+% stars : creates 5 star ratings
+% \stars{rating}
+% provide value of stars out of 5
+%
 \newcommand{\stars}[1]{%
     \begin{minipage}[b]{6em}% Adjust width to fit nicely inline
     \foreach \i in {1,...,5} {%
@@ -177,15 +210,10 @@
 (10cm,-1.75cm) -- (-10cm,-1.75cm);
 \draw[gray, line width=0.8pt, rounded corners=4pt]
 (-10cm,-3.55cm) -- (10cm,-3.55cm);
-
 \draw[gray, line width=0.8pt, rounded corners=4pt]
 (10cm,-6.5cm) -- (-10cm,-6.5cm);
-
-
-
 \draw[gray, line width=0.8pt, rounded corners=4pt]
 (-10cm,-27.8cm) -- (10cm,-27.8cm);
-
 \end{tikzpicture}
 
 %Section: About--------------------------------------
@@ -240,15 +268,16 @@ Software Engineer with hands-on machine operation experience, my career has span
 {\color{currentWork}
 \begin{tabular}{r p{0.95\linewidth}}
 \multicolumn{2}{l}{\fontspec{Inter}Core Responsibilities:} \\
-\textbullet	&		{\fontspec{Inter}	Maintain and evolve software modules across high-precision, high-speed Fuzion SMT platform, ensuring reliability, performance, and production readiness.	}	\\
-\textbullet	&		{\fontspec{Inter}	Lead remote production-line diagnostics by analyzing logs, replicating site conditions, performing root-cause investigations and delivering targeted fixes, patches, and release updates.	}	\\		
-\textbullet	&		{\fontspec{Inter}	Conduct code reviews and enforce software-quality standards across the platform, ensuring robust design, maintainability and consistency in mission-critical automation workflows.	}	\\
+\textbullet	&		{\fontspec{Inter}	Maintain and evolve software for Fuzion SMT platform across branches owning features, processes and applications.	}	\\
+\textbullet	&		{\fontspec{Inter}	Lead remote production-line diagnostics by analyzing logs, replicating site conditions, performing root-cause investigations and delivering targeted fixes, patches, and release updates.	}	\\
+\textbullet	&		{\fontspec{Inter}	Participate in code reviews, enforce software-quality standards across the platform, ensuring smart, robust, maintainable and consistent designs in capital-intensive equipments.	}	\\
 \textbullet	&		{\fontspec{Inter}	Enable field and application engineers to successfully deploy and validate applications by providing technical guidance, interpreting machine data, and supplying required configurations or software updates.	}	\\
-\textbullet	&		{\fontspec{Inter}	Replicate site issues and lead diagnosis to reach the root cause of problems.	}	\\
 \multicolumn{2}{l}{\fontspec{Inter}Key contributions:} \\
-\textbullet	&		{\fontspec{Inter}	Designed, developed, and delivered \underline{Selective Placement}, Fuzion’s first smart pick/buffer/place workflow using customer provided categories and avoiding-priorities, improving product quality and placement intelligence. \href{https://sap586.github.io/GPP/GPP.html?SP_demo_40}{[Simulate]}	}	\\
+\textbullet	&		{\fontspec{Inter}	Currently supporting HSWF (High Speed Wafer Feeder) - Dual Bay integeration with Fuzion Machine.}	\\
+\textbullet	&		{\fontspec{Inter}	Upgraded the AMS workflow from a single point to 13 wafer-level locations, bringing the Calibration reference point from a fixed post location to selectable location in placement area, improving placement accuracy.	}	\\
 \textbullet	&		{\fontspec{Inter}	Engineered SBS using Keyence SR-X300, delivering Fuzion’s first side-barcode scanning capability, making fuzion scan barcode in all the three X, Y and Z axes, with live-view, traceability, and full error-recovery retuning support.}	\\
-\textbullet	&		{\fontspec{Inter}	Upgraded the AMS workflow from a single point to 13 wafer-level locations, improving calibration robustness and hence maintaining placement accuracy.}	\\
+\textbullet	&		{\fontspec{Inter}	Designed, developed, and delivered \underline{Selective Placement}, Fuzion’s first smart pick/buffer/place workflow using customer provided categories and avoiding-priorities, improving product quality and placement intelligence. \href{https://sap586.github.io/GPP/GPP.html?SP_demo_40}{[Simulate]}	}	\\
+\textbullet	&		{\fontspec{Inter}	Fixed a bug where NPI-place will place undipped component for a newly introduced Inspect-Dip-Inspect-Place process.}	\\
 \textbullet	&		{\fontspec{Inter}	Increased platform intelligence by enabling Fuzion to make its own decision to bypass configurable number of pockets for DTF fed matrix trays instead of waiting for operator input on every barcode failures.}	\\
 \textbullet	&		{\fontspec{Inter}	Built the wafer-to-board mapping system that converts customer wafer maps into Fuzion board templates, eliminating hours of manual template creation and enabling direct wafer-data usage.}	\\
 \textbullet	&		{\fontspec{Inter}	Lead Initial implementation of AVP (Advanced Vision Processing), enabling user-defined fiducial finds across ECS, NPI, and Production workflows, increasing alignment flexibility and reducing setup constraints.}	\\

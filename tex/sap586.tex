@@ -5,15 +5,8 @@
 % 
 
 % 
-% How I got into Latex ?
+% If you want to learn more about latex and further possibilities, feel free to contact me at sap586@nyu.edu.
 %
-% My first resume was on Sharelatex
-% They provided the initial resume samples, code, and code editor - compiled into pdf online.
-% Luckily I took the backup of my code for study, before Sharelatex changed to OverLeaf and became a paid service.
-% I still had the code, so that motivated me to build up my own local system for my own resume management.
-% Today, I have ability to compile  my own resume or create any any pdf files based on requirements, in both MAC and WINDOWS environment.
-% I have also recently discovered a way to compile and create pdf files on GITHUB ENVIRONMENT using  Github-Actions technology.
-% If you are interested, feel free to ask me about RESUME-LAB(https://sap586.github.io/resume-lab/) at sap586@nyu.edu.
 % 
 
 \usepackage[
@@ -194,7 +187,7 @@
 \font\fb=''[cmr10]'' 						%for use with \LaTeX command
 
 
-%Section: Title--------------------------------------
+%Section: ------------------------------------------------------------------------------------------------------------------Title--------------------------------------
 \centering
 \href{https://sap586.github.io/Resume/}{$ \Uparrow$}{Sagar Panchal}	\\
 \small \href{mailto:sap586@nyu.edu}{sap586@nyu.edu}		\textbullet{+1 (607) 314-0114}		\textbullet {Binghamton, NY - 13901}	\\
@@ -213,10 +206,12 @@
 \draw[gray, line width=0.8pt, rounded corners=4pt]
 (10cm,-6.5cm) -- (-10cm,-6.5cm);
 \draw[gray, line width=0.8pt, rounded corners=4pt]
-(-10cm,-27.8cm) -- (10cm,-27.8cm);
+(10cm,-24cm) -- (-10cm,-24cm);
+\draw[gray, line width=0.8pt, rounded corners=4pt]
+(-10cm,-27.9cm) -- (10cm,-27.9cm);
 \end{tikzpicture}
 
-%Section: About--------------------------------------
+%Section: ------------------------------------------------------------------------------------------------------------------About--------------------------------------
 \vspace{-2.5em} % adjust value until it looks balanced
 \parbox{1\linewidth}{
 \section{\SectionSize{\textbf{About:}}}
@@ -228,7 +223,7 @@ Software Engineer with hands-on machine operation experience, my career has span
 }
 \end{justify}
 }
-%Section: Education--------------------------------------
+%Section: ------------------------------------------------------------------------------------------------------------------Education--------------------------------------
 \section{\SectionSize{\textbf{Education:}}}
 \vspace{-2em}
 \begin{tabular}{rl}
@@ -238,7 +233,7 @@ Software Engineer with hands-on machine operation experience, my career has span
 \textsc{	Gujarat Technological University	}									&	\\
 \end{tabular}
 
-%Section: Skills--------------------------------------
+%Section: ------------------------------------------------------------------------------------------------------------------Skills--------------------------------------
 \section{\SectionSize{\textbf{Skills:}}}
 \vspace{-3em}
 
@@ -253,7 +248,7 @@ Software Engineer with hands-on machine operation experience, my career has span
 {	\partcircfill{-1}	Git		 								}	& {																					}	&	{	}\\
 \end{tabular}
 
-%Section: Professional Experience--------------------------------------
+%Section: ------------------------------------------------------------------------------------------------------------------Professional Experience--------------------------------------
 \vspace{0em}
 \section{\SectionSize\textbf{Professional Experience:}}
 \vspace{-0.5em}
@@ -273,17 +268,32 @@ Software Engineer with hands-on machine operation experience, my career has span
 \textbullet	&		{\fontspec{Inter}	Participate in code reviews, enforce software-quality standards across the platform, ensuring smart, robust, maintainable and consistent designs in capital-intensive equipments.	}	\\
 \textbullet	&		{\fontspec{Inter}	Enable field and application engineers to successfully deploy and validate applications by providing technical guidance, interpreting machine data, and supplying required configurations or software updates.	}	\\
 \multicolumn{2}{l}{\fontspec{Inter}Key contributions:} \\
-\textbullet	&		{\fontspec{Inter}	Currently leading Fuzion development for HSWF (High Speed Wafer Feeder) - Dual Bay integration.}	\\
-\textbullet	&		{\fontspec{Inter}	Upgraded AMS workflow from a fixed single point to 13 wafer-level locations, bringing the calibration reference point from a fixed post location to selectable location in placement area, improving placement accuracy.	}	\\
-\textbullet	&		{\fontspec{Inter}	Engineered SBS using Keyence SR-X300, delivering Fuzion’s first side-barcode scanning capability, making fuzion scan barcode in all the three X, Y and Z axes, with live-view, traceability, and full error-recovery retuning support.}	\\
-\textbullet	&		{\fontspec{Inter}	Designed, developed, and delivered \underline{Selective Placement}, Fuzion’s first smart pick/buffer/place workflow using customer provided categories and avoiding-priorities, improving product quality and placement intelligence. \href{https://sap586.github.io/GPP/GPP.html?SP_demo_40}{[Simulate]}	}	\\
+%\textbullet	&		{\fontspec{Inter}	Currently leading Fuzion development for HSWF (High Speed Wafer Feeder) - Dual Bay integration.}	\\
+%\textbullet	&		{\fontspec{Inter}	Upgraded AMS workflow from a fixed single point to 13 wafer-level locations, bringing the calibration reference point from a fixed post location to selectable location in placement area, improving placement accuracy.	}	\\
+%\textbullet	&		{\fontspec{Inter}	Engineered SBS using Keyence SR-X300, delivering Fuzion’s first side-barcode scanning capability, making fuzion scan barcode in all the three X, Y and Z axes, with live-view, traceability, and full error-recovery retuning support.}	\\
+%\textbullet	&		{\fontspec{Inter}	Designed, developed, and delivered \underline{Selective Placement}, Fuzion’s first smart pick/buffer/place workflow using customer provided categories and avoiding-priorities, improving product quality and placement intelligence. \href{https://sap586.github.io/GPP/GPP.html?SP_demo_40}{[Simulate]}	}	\\
+%\textbullet	&		{\fontspec{Inter}	Fixed a bug where NPI-place will place undipped component for a newly introduced Inspect-Dip-Inspect-Place process.}	\\
+%\textbullet	&		{\fontspec{Inter}	Fixed process where previous board's PBI(Post Bond Inspection) data will be falsely retained on next board.}	\\
+%\textbullet	&		{\fontspec{Inter}	Increased platform intelligence by enabling Fuzion to make its own decision to bypass configurable number of pockets for DTF fed matrix trays instead of waiting for operator input on every barcode failures.}	\\
+%\textbullet	&		{\fontspec{Inter}	Built the wafer-to-board mapping system that converts customer wafer maps into Fuzion board templates, eliminating hours of manual template creation and enabling direct wafer-data usage.}	\\
+%\textbullet	&		{\fontspec{Inter}	Led Initial implementation of AVP (Advanced Vision Processing), enabling user-defined fiducial finds across ECS, NPI, and Production workflows, increasing alignment flexibility and reducing setup constraints.}	\\
+%\textbullet	&		{\fontspec{Inter}	Integrated Cognex QuickBuild (VPP) with MCOS↔QBIT TCP/IP triggers and full reject/retry handling, enabling Dispense Quality Inspection on the Precision-Bonder platform for the first time.}	\\
+%\textbullet	&		{\fontspec{Inter}	Delivered multiple platform-level enhancements including the Light Intensity Controller, nested-tray support, isosceles fiducial and configurable park-position, strengthening core system capability.}	\\
+\textbullet	&		{\fontspec{Inter}	Currently developing Fuzion software for HSWF (High Speed Wafer Feeder) Dual-Bay support.}	\\
+\textbullet	&		{\fontspec{Inter}	Accuracy Management System :	}	\\
+			&		{\fontspec{Inter}	upgraded AMS workflow to support multiple placement-level locations, bringing calibration reference point from fixed post location to multiple locations in placement area resulting in increased placement accuracy.	}	\\
+\textbullet	&		{\fontspec{Inter}	\underline{Selective Placement} \href{https://sap586.github.io/GPP/GPP.html?SP_demo_40}{[Simulate]} : 	}	\\
+			&		{\fontspec{Inter}	led engineering and software development efforts in developing Selective Placement, Fuzion’s first (and only) smart pick-buffer-place feature, improving placement intelligence and hence product quality.	}	\\
+\textbullet	&		{\fontspec{Inter}	Wafer-to-Board Mapping : }	\\
+			&		{\fontspec{Inter}	enhanced Fuzion's board editor to read Wafer Maps and create Board resembling it to be run on Fuzion machine.}	\\
+\textbullet	&		{\fontspec{Inter}	Quick Build Inspection Trigger : }	\\
+			&		{\fontspec{Inter}	enabled Cognex vpp based dispense inspection trigger from Fuzion Machine Control Operatin System (MCOS).}	\\
+\textbullet	&		{\fontspec{Inter}	Side Barcode Scanner : enabled Fuzion to scan barcodes on on all three Axes.}	\\
+\textbullet	&		{\fontspec{Inter}	Fault Tolerance : implemented configurable consecutive-failure threshold for barcode inspections during producton.}	\\
+\textbullet	&		{\fontspec{Inter}	Advanced Vision Processing : implemented user-defined pattern finds for components reducing setup constraints.}	\\
 \textbullet	&		{\fontspec{Inter}	Fixed a bug where NPI-place will place undipped component for a newly introduced Inspect-Dip-Inspect-Place process.}	\\
 \textbullet	&		{\fontspec{Inter}	Fixed process where previous board's PBI(Post Bond Inspection) data will be falsely retained on next board.}	\\
-\textbullet	&		{\fontspec{Inter}	Increased platform intelligence by enabling Fuzion to make its own decision to bypass configurable number of pockets for DTF fed matrix trays instead of waiting for operator input on every barcode failures.}	\\
-\textbullet	&		{\fontspec{Inter}	Built the wafer-to-board mapping system that converts customer wafer maps into Fuzion board templates, eliminating hours of manual template creation and enabling direct wafer-data usage.}	\\
-\textbullet	&		{\fontspec{Inter}	Led Initial implementation of AVP (Advanced Vision Processing), enabling user-defined fiducial finds across ECS, NPI, and Production workflows, increasing alignment flexibility and reducing setup constraints.}	\\
-\textbullet	&		{\fontspec{Inter}	Integrated Cognex QuickBuild (VPP) with MCOS↔QBIT TCP/IP triggers and full reject/retry handling, enabling Dispense Quality Inspection on the Precision-Bonder platform for the first time.}	\\
-\textbullet	&		{\fontspec{Inter}	Delivered multiple platform-level enhancements including the Light Intensity Controller, nested-tray support, isosceles fiducial and configurable park-position, strengthening core system capability.}	\\
+\textbullet	&		{\fontspec{Inter}	Delivered multiple platform-level enhancements including the Light Intensity Controller, nested-tray support, isosceles fiducial and configurable park-position strengthening core system capability.}	\\
 \textbullet	&		{\fontspec{Inter}	C · C++ · C\# · RTOS (VxWorks) · Computer Vision (Keyence, Cognex)												}	\\
 \end{tabular}
 }
@@ -332,6 +342,29 @@ $\circ$	&	{\fontspec{Inter}	C · C++ · Java · JavaFX · Computer Vision (OpenC
 \SpaceBetweenJobs
 
 {\color{previousCompany}
+\hspace*{-2em}
+\noindent
+\colorbox{gray!15}{
+    \parbox[c][0.6em][c]{1.05\linewidth}{
+        \faBriefcase\;\textsc{Automation Engineer, Prima Automation, Ahmedabad, IN}
+        \hfill \emph{Jun 14 - Jan 16}
+    }
+}
+{\color{previousWork}
+\begin{tabular}{r p{0.95\linewidth}}
+%$\circ$	&	{\fontspec{Inter}	Worked with \underline{machine-automation} systems using Siemens PLC-HMI as control module, provide technical support including software development, testing, FAT/SAT and commisioning support.									}	\\
+%$\circ$	&	{\fontspec{Inter}	Support development and maintenance of software (like HMI screens, PLC code, AC-drive configurations, IP-configs, etc) and documentation including control panel layouts made in AutoCAD and electrical drawings made in E-plan.	}	\\
+$\circ$	&	{\fontspec{Inter}	Developed and maintained software for PLC/HMI based automation systems including HMI screens, PLC Ladder logic, AC-drive configurations, IP-configs, etc and documentation including control panel layouts and electrical drawings.	}	\\
+$\circ$	&	{\fontspec{Inter}	PLC (Siemens, Allen-Bradley) · E-Plan · AutoCAD 												}	\\
+\end{tabular}
+}
+\SpaceBetweenJobs
+
+%Section: ------------------------------------------------------------------------------------------------------------------Education Work Experience--------------------------------------
+\vspace{0.2em}
+\section{\SectionSize\textbf{Educational Work Experience:}}
+\vspace{-0.5em}
+{\color{previousCompany}
 \noindent
 \colorbox{gray!15}{
     \parbox[c][0.6em][c]{\linewidth}{
@@ -378,25 +411,10 @@ $\circ$	&	{\fontspec{Inter}	Mentored high-school interns in Arduino, IoT, roboti
 }
 \SpaceBetweenJobsSpecial
 
-{\color{previousCompany}
-\hspace*{-2em}
-\noindent
-\colorbox{gray!15}{
-    \parbox[c][0.6em][c]{1.05\linewidth}{
-        \faBriefcase\;\textsc{Automation Engineer, Prima Automation, Ahmedabad, IN}
-        \hfill \emph{Jun 14 - Jan 16}
-    }
-}
-{\color{previousWork}
-\begin{tabular}{r p{0.95\linewidth}}
-%$\circ$	&	{\fontspec{Inter}	Worked with \underline{machine-automation} systems using Siemens PLC-HMI as control module, provide technical support including software development, testing, FAT/SAT and commisioning support.									}	\\
-%$\circ$	&	{\fontspec{Inter}	Support development and maintenance of software (like HMI screens, PLC code, AC-drive configurations, IP-configs, etc) and documentation including control panel layouts made in AutoCAD and electrical drawings made in E-plan.	}	\\
-$\circ$	&	{\fontspec{Inter}	Developed and maintained software for PLC/HMI based automation systems including HMI screens, PLC Ladder logic, AC-drive configurations, IP-configs, etc and documentation including control panel layouts and electrical drawings.	}	\\
-$\circ$	&	{\fontspec{Inter}	PLC (Siemens, Allen-Bradley) · E-Plan · AutoCAD 												}	\\
-\end{tabular}
-}
 
-\SpaceBetweenJobs
+
+
+%Section: ------------------------------------------------------------------------------------------------------------------link to source code--------------------------------------
 \vspace{0.1em}
 \small 	{	\hfill {This document is prepared using \LaTeX. Click \href{https://raw.githubusercontent.com/sap586/Resume/refs/heads/main/tex/sap586.tex}{here} to download the source code.}
 \end{document}

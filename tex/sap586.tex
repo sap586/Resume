@@ -25,6 +25,7 @@
 \usepackage{fontspec}
 \usepackage{graphicx}
 \usepackage{color}
+\usepackage[normalem]{ulem}	%for underline control
 \usepackage{lipsum}
 \usepackage{ragged2e}
 \usepackage{fontspec}
@@ -52,6 +53,7 @@
 \definecolor{currentCompany}{rgb}{0.1,0.1,0.1}
 \definecolor{currentRole}{rgb}{0.1,0.1,0.1}
 \definecolor{currentWork}{rgb}{0.1,0.1,0.1}
+\definecolor{underlineColor}{rgb}{0.5,0.5,0.5}
 \newcommand{\apple}{\char"F8FF}
 \newcommand{\SectionSize}{\large}
 \newcommand{\SpaceBetweenJobs}{\vspace{-1em}}
@@ -181,7 +183,6 @@
     \end{minipage}%
 }
 
-
 \begin{document}
 \pagestyle{empty} 						% non-numbered pages
 \font\fb=''[cmr10]'' 						%for use with \LaTeX command
@@ -218,7 +219,7 @@
 \begin{justify}
 {\fontspec{Inter}
 {\color{currentWork}
-Software Engineer with hands-on machine operation experience, my career has spanned the full spectrum of Automation Engineering, from hands-on electrical testing and troubleshooting to developing and maintaining critical sections of large-scale codebases that powers complex machineries, enabling them to do complicated tasks. Currently seeking opportunities to solve bigger problems, grow with evolving technology while contributing to build advanced automation systems.
+Software Engineer with hands-on machine operation experience, my career has spanned the full spectrum of Automation Engineering, from hands-on electrical testing and troubleshooting to developing and maintaining critical sections of large-scale codebases that power complex machineries, enabling them to do complicated tasks. Currently seeking opportunities to solve bigger problems, grow with evolving technology while contributing to building advanced automation systems.
 }
 }
 \end{justify}
@@ -267,7 +268,7 @@ Software Engineer with hands-on machine operation experience, my career has span
 \textbullet	&		{\fontspec{Inter}	Lead remote production-line diagnostics by analyzing logs, replicating site conditions, performing root-cause investigations and delivering targeted fixes, patches, and release updates.	}	\\
 \textbullet	&		{\fontspec{Inter}	Participate in code reviews, enforce software-quality standards across the platform, ensuring smart, robust, maintainable and consistent designs in capital-intensive equipments.	}	\\
 \textbullet	&		{\fontspec{Inter}	Enable field and application engineers to successfully deploy and validate applications by providing technical guidance, interpreting machine data, and supplying required configurations or software updates.	}	\\
-\multicolumn{2}{l}{\fontspec{Inter}Key contributions:} \\
+\multicolumn{2}{l}{\fontspec{Inter}Projects:} \\
 %\textbullet	&		{\fontspec{Inter}	Currently leading Fuzion development for HSWF (High Speed Wafer Feeder) - Dual Bay integration.}	\\
 %\textbullet	&		{\fontspec{Inter}	Upgraded AMS workflow from a fixed single point to 13 wafer-level locations, bringing the calibration reference point from a fixed post location to selectable location in placement area, improving placement accuracy.	}	\\
 %\textbullet	&		{\fontspec{Inter}	Engineered SBS using Keyence SR-X300, delivering Fuzion’s first side-barcode scanning capability, making fuzion scan barcode in all the three X, Y and Z axes, with live-view, traceability, and full error-recovery retuning support.}	\\
@@ -279,21 +280,23 @@ Software Engineer with hands-on machine operation experience, my career has span
 %\textbullet	&		{\fontspec{Inter}	Led Initial implementation of AVP (Advanced Vision Processing), enabling user-defined fiducial finds across ECS, NPI, and Production workflows, increasing alignment flexibility and reducing setup constraints.}	\\
 %\textbullet	&		{\fontspec{Inter}	Integrated Cognex QuickBuild (VPP) with MCOS↔QBIT TCP/IP triggers and full reject/retry handling, enabling Dispense Quality Inspection on the Precision-Bonder platform for the first time.}	\\
 %\textbullet	&		{\fontspec{Inter}	Delivered multiple platform-level enhancements including the Light Intensity Controller, nested-tray support, isosceles fiducial and configurable park-position, strengthening core system capability.}	\\
-\textbullet	&		{\fontspec{Inter}	Currently developing Fuzion software for HSWF (High Speed Wafer Feeder) Dual-Bay support.}	\\
-\textbullet	&		{\fontspec{Inter}	Accuracy Management System :	}	\\
-			&		{\fontspec{Inter}	upgraded AMS workflow to support multiple placement-level locations, bringing calibration reference point from fixed post location to multiple locations in placement area resulting in increased placement accuracy.	}	\\
-\textbullet	&		{\fontspec{Inter}	\underline{Selective Placement} \href{https://sap586.github.io/GPP/GPP.html?SP_demo_40}{[Simulate]} : 	}	\\
-			&		{\fontspec{Inter}	led engineering and software development efforts in developing Selective Placement, Fuzion’s first (and only) smart pick-buffer-place feature, improving placement intelligence and hence product quality.	}	\\
-\textbullet	&		{\fontspec{Inter}	Wafer-to-Board Mapping : }	\\
-			&		{\fontspec{Inter}	enhanced Fuzion's board editor to read Wafer Maps and create Board resembling it to be run on Fuzion machine.}	\\
-\textbullet	&		{\fontspec{Inter}	Quick Build Inspection Trigger : }	\\
-			&		{\fontspec{Inter}	enabled Cognex vpp based dispense inspection trigger from Fuzion Machine Control Operatin System (MCOS).}	\\
-\textbullet	&		{\fontspec{Inter}	Side Barcode Scanner : enabled Fuzion to scan barcodes on on all three Axes.}	\\
-\textbullet	&		{\fontspec{Inter}	Fault Tolerance : implemented configurable consecutive-failure threshold for barcode inspections during producton.}	\\
-\textbullet	&		{\fontspec{Inter}	Advanced Vision Processing : implemented user-defined pattern finds for components reducing setup constraints.}	\\
-\textbullet	&		{\fontspec{Inter}	Fixed a bug where NPI-place will place undipped component for a newly introduced Inspect-Dip-Inspect-Place process.}	\\
-\textbullet	&		{\fontspec{Inter}	Fixed process where previous board's PBI(Post Bond Inspection) data will be falsely retained on next board.}	\\
-\textbullet	&		{\fontspec{Inter}	Delivered multiple platform-level enhancements including the Light Intensity Controller, nested-tray support, isosceles fiducial and configurable park-position strengthening core system capability.}	\\
+\textbullet	&		{\fontspec{Inter}	High Speed Wafer Feeder (HSWF) advancements :	}	\\
+			&		{\fontspec{Inter}	- Currently developing \renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{Fuzion software}}} to support HSWF Dual-Bay enhancement.		}	\\
+\textbullet	&		{\fontspec{Inter}	Accuracy Management System (\renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{AMS}}}) :	}	\\
+			&		{\fontspec{Inter}	- Brought calibration reference point from fixed post location to multiple (13) wafer-level locations in board-handling area,		}	\\
+			&		{\fontspec{Inter}	- making Fuzion machine to achieve \renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{higher accuracy}}} in placement-area. 		}	\\
+\textbullet	&		{\fontspec{Inter}	Selective Placement (\renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{SP}}}) \href{https://sap586.github.io/GPP/GPP.html?SP_demo_40}{[simulate]} :		}	\\
+			&		{\fontspec{Inter}	- Developed Fuzion's first (and only) \renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{smart pick-buffer-place}}} workflow based on customer provided avoiding-priority rules, 		}	\\
+			&		{\fontspec{Inter}	- improving product quality and reducing defect risk.		}	\\
+\textbullet	&		{\fontspec{Inter}	Side Barcode Scanner (\renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{SBS}}}) : 	}	\\
+			&		{\fontspec{Inter}	- Implemented Fuzion's first capability to scan barcodes on the side of components,	}	\\
+			&		{\fontspec{Inter}	- making Fuzion fully capable of doing Computer-Vision operations on \renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{all three axes}}} (X, Y and Z).		}	\\
+\textbullet	&		{\fontspec{Inter}	Wafer-to Board (\renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{W2B}}}) mapping system : enhanced Fuzion's board-editor to import Wafer maps \& create board-template.	}	\\
+\textbullet	&		{\fontspec{Inter}	Advanced Vision Process (\renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{AVP}}}) : enabled user defined pattern finds for components reducing setup-constraints.	}	\\
+\textbullet	&		{\fontspec{Inter}	Enabled barcode-find attempts on different pockets of matrix tray allowing configurable fault-tolerance	}	\\
+\textbullet	&		{\fontspec{Inter}	Fixed bug where NPI-place will place undipped component for Inspect-Dip-Inspect-Place (IDIP) process. 		}	\\
+\textbullet	&		{\fontspec{Inter}	Fixed bug where Post-Bond Inspection (PBI) data of previous board will be falsely retained to next board.		}	\\
+\textbullet	&		{\fontspec{Inter}	Delivered multiple platform-level enhancements including Light Intensity Controller (\renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{LIC}}}), Quick-Build Inspection Trigger (\renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{QBIT}}}), configurable park-positions, etc strengthening core system capability.}	\\
 \textbullet	&		{\fontspec{Inter}	C · C++ · C\# · RTOS (VxWorks) · Computer Vision (Keyence, Cognex)												}	\\
 \end{tabular}
 }
@@ -312,7 +315,7 @@ Software Engineer with hands-on machine operation experience, my career has span
 {\color{previousWork}
 \begin{tabular}{r p{0.95\linewidth}}
 $\circ$	&	{\fontspec{Inter}	Developed SCADA and programmed hardware to achieve automation in Solar power plants including communication to inverters, various sensors, cameras and servo motors.	}	\\
-$\circ$	&	{\fontspec{Inter}	Python · Ignition · PLC (GE) · RTAC (SEL) · E-Switch (Red Lion)												}	\\
+$\circ$	&	{\fontspec{Inter}	Ignition · PLC (GE) · RTAC (SEL) · E-Switch (Red Lion)												}	\\
 \end{tabular}
 }
 
@@ -333,7 +336,7 @@ $\circ$	&	{\fontspec{Inter}	Python · Ignition · PLC (GE) · RTAC (SEL) · E-Sw
 %$\circ$	&	{\fontspec{Inter}	Evolved \underline{machine-automation software} across rotary machines with CV Inspection coordinating servo-motion, sensor-driven logic, EVT automation via PCI-e card and PC application based database-supported workflows.	}	\\
 %$\circ$	&	{\fontspec{Inter}	Enhanced precision laser-measurement stations, semiconductor-packaging machines, and PID-controlled TVAC systems by integrating database-linked classification logic, improving QA reliability and reducing manual effort.	}	\\
 %$\circ$	&	{\fontspec{Inter}	Helped support modernization of full-stack systems including the public shopping-cart redesign, product-visibility management and lifecycle-tracking tools, increasing platform reliability and removing hours of manual data handling.	}	\\
-$\circ$	&	{\fontspec{Inter}	Primarily responsible for developing machine-automation software for RF components test systems, packaging machines, dimension measurement machines - coordinating with motion-control interfaces, test equipments \& db-backed workflows.	}	\\
+$\circ$	&	{\fontspec{Inter}	Primarily responsible for developing \renewcommand{\ULdepth}{0.25em}\uline{machine-automation software} for RF components test systems, packaging machines, dimension measurement machine - coordinating with motion-control interfaces, test equipments \& db-backed workflows.	}	\\
 $\circ$	&	{\fontspec{Inter}	Additionally supported \& upgraded company website including the public shopping-cart, product-visibility management and lifecycle-tracking tools, increasing platform reliability and removing hours of manual data handling.	}	\\
 $\circ$	&	{\fontspec{Inter}	C · C++ · Java · JavaFX · Computer Vision (OpenCV) · web - (html, CSS, javascript) · db (SQL) 												}	\\
 \end{tabular}
@@ -354,7 +357,7 @@ $\circ$	&	{\fontspec{Inter}	C · C++ · Java · JavaFX · Computer Vision (OpenC
 \begin{tabular}{r p{0.95\linewidth}}
 %$\circ$	&	{\fontspec{Inter}	Worked with \underline{machine-automation} systems using Siemens PLC-HMI as control module, provide technical support including software development, testing, FAT/SAT and commisioning support.									}	\\
 %$\circ$	&	{\fontspec{Inter}	Support development and maintenance of software (like HMI screens, PLC code, AC-drive configurations, IP-configs, etc) and documentation including control panel layouts made in AutoCAD and electrical drawings made in E-plan.	}	\\
-$\circ$	&	{\fontspec{Inter}	Developed and maintained software for PLC/HMI based automation systems including HMI screens, PLC Ladder logic, AC-drive configurations, IP-configs, etc and documentation including control panel layouts and electrical drawings.	}	\\
+$\circ$	&	{\fontspec{Inter}	Developed and maintained software for \renewcommand{\ULdepth}{0.25em}\uline{PLC/HMI based automation systems} including HMI screens, PLC Ladder logic, AC-drive configurations, IP-configs, etc and documentation including control panel layouts and electrical drawings.	}	\\
 $\circ$	&	{\fontspec{Inter}	PLC (Siemens, Allen-Bradley) · E-Plan · AutoCAD 												}	\\
 \end{tabular}
 }
@@ -374,7 +377,7 @@ $\circ$	&	{\fontspec{Inter}	PLC (Siemens, Allen-Bradley) · E-Plan · AutoCAD 		
 }
 {\color{previousWork}
 \begin{tabular}{r p{0.95\linewidth}}
-$\circ$	&	{\fontspec{Inter}	Developed Doppler-radar based pedestrian-counting device and transferred data to back-end services using BLE.			}	\\
+$\circ$	&	{\fontspec{Inter}	Developed Doppler-radar based \renewcommand{\ULdepth}{0.25em}\uline{pedestrian-counting device} and transferred data to back-end services using BLE.			}	\\
 $\circ$	&	{\fontspec{Inter}	Deployed sensors at multiple NYC locations and validated field performance							}	\\
 \end{tabular}
 }
@@ -384,7 +387,7 @@ $\circ$	&	{\fontspec{Inter}	Deployed sensors at multiple NYC locations and valid
 \noindent
 \colorbox{gray!15}{
     \parbox[c][0.6em][c]{\linewidth}{
-        \faBook\;\textsc{Instructor (ITEST Program), robotics \& mechatronics dpt., NYU}
+        \faBook\;\textsc{Instructor (ITEST Program), robotics \& mechatronics dept., NYU}
         \hfill \emph{Fall 2017}
     }
 }

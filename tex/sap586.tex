@@ -183,6 +183,11 @@
     \end{minipage}%
 }
 
+\newcommand{\myUnderline}[1]{%
+  \setlength{\ULdepth}{0.25em}%
+  {\color{underlineColor}\uline{\textcolor{currentWork}{#1}}}%
+}
+
 \begin{document}
 \pagestyle{empty} 						% non-numbered pages
 \font\fb=''[cmr10]'' 						%for use with \LaTeX command
@@ -244,7 +249,7 @@ Software Engineer with hands-on machine operation experience, my career has span
 { 	\partcircfill{-1}	C										} 	& { \partcircfill{82}	Distributed control systems (PC + RTOS(VxWorks))			}	&	{	}\\
 { 	\partcircfill{-1}	C++										}	& { \partcircfill{75} 	PC-based machine control systems							}	&	{	}\\
 { 	\partcircfill{-1}	C\#										}	& {	\partcircfill{65} 	Embedded control systems 									}	&	{	}\\
-{ 	\partcircfill{-1}	\underline{Java}						}	& {	\partcircfill{55} 	\rlap{PLC/SCADA based automation systems (Ladder. FBD)	}	}	&	{	}\\
+{ 	\partcircfill{-1}	\myUnderline{Java}						}	& {	\partcircfill{55} 	\rlap{PLC/SCADA based automation systems (Ladder. FBD)	}	}	&	{	}\\
 { 	\partcircfill{-1}	Python									}	& {	\partcircfill{65} 	Computer Vision												}	&	{	}\\
 {	\partcircfill{-1}	Git		 								}	& {																					}	&	{	}\\
 \end{tabular}
@@ -264,40 +269,30 @@ Software Engineer with hands-on machine operation experience, my career has span
 {\color{currentWork}
 \begin{tabular}{r p{0.95\linewidth}}
 \multicolumn{2}{l}{\fontspec{Inter}Core Responsibilities:} \\
-\textbullet	&		{\fontspec{Inter}	Maintain and evolve software for Fuzion SMT platform across branches owning features, processes and applications.	}	\\
-\textbullet	&		{\fontspec{Inter}	Lead remote production-line diagnostics by analyzing logs, replicating site conditions, performing root-cause investigations and delivering targeted fixes, patches, and release updates.	}	\\
-\textbullet	&		{\fontspec{Inter}	Participate in code reviews, enforce software-quality standards across the platform, ensuring smart, robust, maintainable and consistent designs in capital-intensive equipments.	}	\\
-\textbullet	&		{\fontspec{Inter}	Enable field and application engineers to successfully deploy and validate applications by providing technical guidance, interpreting machine data, and supplying required configurations or software updates.	}	\\
-\multicolumn{2}{l}{\fontspec{Inter}Projects:} \\
-%\textbullet	&		{\fontspec{Inter}	Currently leading Fuzion development for HSWF (High Speed Wafer Feeder) - Dual Bay integration.}	\\
-%\textbullet	&		{\fontspec{Inter}	Upgraded AMS workflow from a fixed single point to 13 wafer-level locations, bringing the calibration reference point from a fixed post location to selectable location in placement area, improving placement accuracy.	}	\\
-%\textbullet	&		{\fontspec{Inter}	Engineered SBS using Keyence SR-X300, delivering Fuzion’s first side-barcode scanning capability, making fuzion scan barcode in all the three X, Y and Z axes, with live-view, traceability, and full error-recovery retuning support.}	\\
-%\textbullet	&		{\fontspec{Inter}	Designed, developed, and delivered \underline{Selective Placement}, Fuzion’s first smart pick/buffer/place workflow using customer provided categories and avoiding-priorities, improving product quality and placement intelligence. \href{https://sap586.github.io/GPP/GPP.html?SP_demo_40}{[Simulate]}	}	\\
-%\textbullet	&		{\fontspec{Inter}	Fixed a bug where NPI-place will place undipped component for a newly introduced Inspect-Dip-Inspect-Place process.}	\\
-%\textbullet	&		{\fontspec{Inter}	Fixed process where previous board's PBI(Post Bond Inspection) data will be falsely retained on next board.}	\\
-%\textbullet	&		{\fontspec{Inter}	Increased platform intelligence by enabling Fuzion to make its own decision to bypass configurable number of pockets for DTF fed matrix trays instead of waiting for operator input on every barcode failures.}	\\
-%\textbullet	&		{\fontspec{Inter}	Built the wafer-to-board mapping system that converts customer wafer maps into Fuzion board templates, eliminating hours of manual template creation and enabling direct wafer-data usage.}	\\
-%\textbullet	&		{\fontspec{Inter}	Led Initial implementation of AVP (Advanced Vision Processing), enabling user-defined fiducial finds across ECS, NPI, and Production workflows, increasing alignment flexibility and reducing setup constraints.}	\\
-%\textbullet	&		{\fontspec{Inter}	Integrated Cognex QuickBuild (VPP) with MCOS↔QBIT TCP/IP triggers and full reject/retry handling, enabling Dispense Quality Inspection on the Precision-Bonder platform for the first time.}	\\
-%\textbullet	&		{\fontspec{Inter}	Delivered multiple platform-level enhancements including the Light Intensity Controller, nested-tray support, isosceles fiducial and configurable park-position, strengthening core system capability.}	\\
-\textbullet	&		{\fontspec{Inter}	High Speed Wafer Feeder (HSWF) advancements :	}	\\
-			&		{\fontspec{Inter}	- Currently developing \renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{Fuzion software}}} to support HSWF Dual-Bay enhancement.		}	\\
-\textbullet	&		{\fontspec{Inter}	Accuracy Management System (\renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{AMS}}}) :	}	\\
-			&		{\fontspec{Inter}	- Brought calibration reference point from fixed post location to multiple (13) wafer-level locations in board-handling area,		}	\\
-			&		{\fontspec{Inter}	- making Fuzion machine to achieve \renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{higher accuracy}}} in placement-area. 		}	\\
-\textbullet	&		{\fontspec{Inter}	Selective Placement (\renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{SP}}}) \href{https://sap586.github.io/GPP/GPP.html?SP_demo_40}{[simulate]} :		}	\\
-			&		{\fontspec{Inter}	- Developed Fuzion's first (and only) \renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{smart pick-buffer-place}}} workflow based on customer provided avoiding-priority rules, 		}	\\
-			&		{\fontspec{Inter}	- improving product quality and reducing defect risk.		}	\\
-\textbullet	&		{\fontspec{Inter}	Side Barcode Scanner (\renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{SBS}}}) : 	}	\\
-			&		{\fontspec{Inter}	- Implemented Fuzion's first capability to scan barcodes on the side of components,	}	\\
-			&		{\fontspec{Inter}	- making Fuzion fully capable of doing Computer-Vision operations on \renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{all three axes}}} (X, Y and Z).		}	\\
-\textbullet	&		{\fontspec{Inter}	Wafer-to Board (\renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{W2B}}}) mapping system : enhanced Fuzion's board-editor to import Wafer maps \& create board-template.	}	\\
-\textbullet	&		{\fontspec{Inter}	Advanced Vision Process (\renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{AVP}}}) : enabled user defined pattern finds for components reducing setup-constraints.	}	\\
-\textbullet	&		{\fontspec{Inter}	Enabled barcode-find attempts on different pockets of matrix tray allowing configurable fault-tolerance	}	\\
-\textbullet	&		{\fontspec{Inter}	Fixed bug where NPI-place will place undipped component for Inspect-Dip-Inspect-Place (IDIP) process. 		}	\\
-\textbullet	&		{\fontspec{Inter}	Fixed bug where Post-Bond Inspection (PBI) data of previous board will be falsely retained to next board.		}	\\
-\textbullet	&		{\fontspec{Inter}	Delivered multiple platform-level enhancements including Light Intensity Controller (\renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{LIC}}}), Quick-Build Inspection Trigger (\renewcommand{\ULdepth}{0.25em}{\color{underlineColor}\uline{\textcolor{currentWork}{QBIT}}}), configurable park-positions, etc strengthening core system capability.}	\\
-\textbullet	&		{\fontspec{Inter}	C · C++ · C\# · RTOS (VxWorks) · Computer Vision (Keyence, Cognex)												}	\\
+\textbullet	&		{\fontspec{Inter}	Maintain and evolve software for Fuzion SMT platform across branches owning features, processes and applications.	                                                                                                    }	\\
+\textbullet	&		{\fontspec{Inter}	Remote production-line diagnostics - analyzing logs, replicating site conditions, performing root-cause investigations and delivering targeted fixes, patches, and release updates.	                            }	\\
+\textbullet	&		{\fontspec{Inter}	Participate in code reviews, enforce software-quality standards across the platform, ensuring \myUnderline{smart}, robust, maintainable and consistent designs in capital-intensive equipments.	                                    }	\\
+\textbullet	&		{\fontspec{Inter}	Enable field and application engineers to successfully deploy and validate applications by providing technical guidance, interpreting machine data, and supplying required configurations or software updates.	        }	\\
+\multicolumn{2}{l}{\fontspec{Inter}Key contributions:                                                                                                                                                                                                           }   \\
+\textbullet	&		{\fontspec{Inter}	High Speed Wafer Feeder (HSWF) advancements :	                                                                                                                                                                        }	\\
+			&		{\fontspec{Inter}	\partcircfill{-1}Currently supporting \myUnderline{Fuzion} software development for HSWF Dual-Bay enhancements.		                        }	\\
+\textbullet	&		{\fontspec{Inter}	Variable Calibration Reference Point (CRP) :	                                                                                            }	\\
+			&		{\fontspec{Inter}	\partcircfill{-1}Enabled AMS process to run on 13 wafer-level locations in board handling area.                                                            }   \\
+			&		{\fontspec{Inter}	\partcircfill{-1}This made trimming process more accurate resulting increased \myUnderline{placement-accuracy}.           } 	\\
+\textbullet	&		{\fontspec{Inter}	Selective Placement \href{https://sap586.github.io/GPP/GPP.html?SP_demo_40}{[simulate]} :		                            }	\\
+			&		{\fontspec{Inter}	\partcircfill{-1}Developed Fuzion's first (and only) smart pick-buffer-place workflow based on avoiding-priority rules. 		}	\\
+			&		{\fontspec{Inter}	\partcircfill{-1}This made Fuzion do intelligent placements resulting in \myUnderline{reducing product failures}.		                                                                                                                                                            }	\\
+\textbullet	&		{\fontspec{Inter}	Side Barcode Scanner (SBS) : 	                                                                                                }	\\
+			&		{\fontspec{Inter}	\partcircfill{-1}Implemented Fuzion's first capability to scan barcodes on the side of components,	                                                                                                                                    }	\\
+			&		{\fontspec{Inter}	\partcircfill{-1}This made Fuzion fully capable of doing Computer-Vision operations on all three axes (X, Y and Z).		                        }	\\
+\textbullet	&		{\fontspec{Inter}	Delivered multiple platform-level enhancements including :	                                                                                                                                                                        }	\\
+        	&		{\fontspec{Inter}	\partcircfill{-1}Wafer-to-Board mapping (W2B) : enhanced Fuzion's board-editor to import Wafer maps \& create board-template.	            }	\\
+            &		{\fontspec{Inter}	\partcircfill{-1}Advanced Vision Process (AVP) : enabled user defined pattern finds for components reducing setup-constraints.	                }	\\
+            &		{\fontspec{Inter}	\partcircfill{-1}Barcode Find Attempts : implemented BFA on different pockets of matrix tray allowing configurable fault-tolerance	                                                                                                                }	\\
+            &		{\fontspec{Inter}	\partcircfill{-1}Fixed bug where NPI-place will place undipped component for Inspect-Dip-Inspect-Place (IDIP) process. 		                                                                                                            }	\\
+            &		{\fontspec{Inter}	\partcircfill{-1}Fixed bug where Post-Bond Inspection (PBI) data of previous board will be falsely retained to next board.		                                                                                                        }	\\
+        	&		{\fontspec{Inter}	\partcircfill{-1}Light Intensity Controller (LIC), Quick-Build Inspection Trigger (QBIT), etc strengthening core system capability.}	\\
+\textbullet	&		{\fontspec{Inter}	C · C++ · C\# · RTOS (VxWorks) · Computer Vision (Keyence, Cognex)												                                                                                                        }	\\
 \end{tabular}
 }
 
@@ -418,6 +413,6 @@ $\circ$	&	{\fontspec{Inter}	Mentored high-school interns in Arduino, IoT, roboti
 
 
 %Section: ------------------------------------------------------------------------------------------------------------------link to source code--------------------------------------
-\vspace{0.1em}
+\vspace{-0.1em}
 \small 	{	\hfill {This document is prepared using \LaTeX. Click \href{https://raw.githubusercontent.com/sap586/Resume/refs/heads/main/tex/sap586.tex}{here} to download the source code.}
 \end{document}
